@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design MD Selector"
+  short_description: "Pick design-md references for prototypes"
+  default_prompt: "Use $design-md-selector to shortlist design Markdown references before creating an HTML or Figma prototype."

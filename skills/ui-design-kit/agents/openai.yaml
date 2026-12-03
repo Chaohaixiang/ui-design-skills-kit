@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Design Kit · 设计工具包"
+  short_description: "UI workflow and visual exploration"
+  default_prompt: "Use $ui-design-kit to plan and build a UI prototype with references, visual concepts, assets and appropriate motion."

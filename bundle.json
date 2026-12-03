@@ -1,0 +1,62 @@
+{
+  "name": "ui-design-skills-kit",
+  "version": "1.0.0",
+  "date": "2026-12-03",
+  "description": "参考选型、视觉探索、图像素材与 GSAP 动效的一体化 UI / HTML 设计工具包",
+  "external_dependencies": [
+    {
+      "name": "product-design:ideate",
+      "provider": "OpenAI Product Design",
+      "distribution": "external-plugin-only",
+      "license": "Proprietary"
+    },
+    {
+      "name": "awesome-design-md",
+      "source": "https://github.com/VoltAgent/awesome-design-md",
+      "configuration": "CODEX_DESIGN_MD_REPO or explicit repo path"
+    }
+  ],
+  "skills": [
+    "design-md-selector",
+    "gsap-core",
+    "gsap-react",
+    "imagegen",
+    "ui-design-kit",
+    "ui-ideation"
+  ],
+  "sha256": {
+    ".gitattributes": "37be7ad120543e50f37edd1a63552cf6a4e9c506565cbc9d11fa743616659740",
+    ".gitignore": "a9263a430707c279dfd52a1e72f3795fc176f1fc12281b3fb6f2ef228f543529",
+    "docs/design-flow.md": "83dd380d625e0d19ffff2c6a1cad1bb640ec9428b909bb24e36cc32aafd01e0c",
+    "docs/design-flow.mmd": "6f209c233cdc776585dfa7a1dd97d28caafffade887801c2be5fd1baf634c83f",
+    "docs/design-flow.svg": "dae3c677c0ddf47479b5541de9a0466927a83577a618380c7c07e8bd4a121dad",
+    "install.ps1": "066eec8fa6e60329e51cc19848f9b2ed3321455ebe629ee3b75848c804ff8ae5",
+    "LICENSE": "b25a3e8929d3fc29b0de7080506348744db5f9b6ea693c892925090ccb63d6b2",
+    "README.md": "8179bb1a6ac38bdf4297562d0ecf4c4df88c424f20b343f0b245f42f43e215da",
+    "skills/design-md-selector/agents/openai.yaml": "fc28c5ef2ffde9fa105ff470feeef26ea5ec9fe12f5d76e4b629c3b0c38f3890",
+    "skills/design-md-selector/references/design-md-map.md": "ecd8e42f56097a4a46933951276e6223b37e03588c76edbc1a1a36b1753ce8e7",
+    "skills/design-md-selector/scripts/select_design_md.py": "24c672d70a3cfa753be1990c9b86d46121f79f29295428b32b33ddad22066cb0",
+    "skills/design-md-selector/SKILL.md": "2d4bd2f0f33cb1af9f2af4de593106272ce98dd9a7887dcc031a67e9eb90e8f7",
+    "skills/gsap-core/LICENSE": "b8297853320e83ac0bee09cc0ef23254efbac3aee1d74aa3b3bcd0eac58894b8",
+    "skills/gsap-core/SKILL.md": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
+    "skills/gsap-react/LICENSE": "b8297853320e83ac0bee09cc0ef23254efbac3aee1d74aa3b3bcd0eac58894b8",
+    "skills/gsap-react/SKILL.md": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74",
+    "skills/imagegen/agents/openai.yaml": "1797be4076717806df54aa9331c07ac8eebe32c69f32132d5858712b05406146",
+    "skills/imagegen/assets/imagegen-small.svg": "087c1632a3b8a2ed4d6218952e7ba7ae2221a979f84233667ed2c587998784da",
+    "skills/imagegen/assets/imagegen.png": "95952f644064eb9e890f98d8db07216347186526e4c41ad66d3420629eb86e20",
+    "skills/imagegen/LICENSE.txt": "44e03f7e263eb3ad256440c1eeab5e49168baff5a78ecef9a5447261cf3a91bc",
+    "skills/imagegen/references/cli.md": "29dc8c1e3e5d9a20aee587fedb46a464552b6ec118d93bbd90c8d86e30502c8c",
+    "skills/imagegen/references/codex-network.md": "cba3b4d24d30f38adf8021b6e9b49ec5261a9e45e7df31047ec451c916c99b0a",
+    "skills/imagegen/references/image-api.md": "695909437b792aff171477dba127476a11235c220beb06533cce7c1495a042c8",
+    "skills/imagegen/references/prompting.md": "d957a45cb24fe2cf1a85858674fc533f15a5f4621355f559a13a93168999c2dd",
+    "skills/imagegen/references/sample-prompts.md": "76cc8a2988efb6e844a99ff9908b2b11cc07467510fc909002abcc0ee3f0701b",
+    "skills/imagegen/scripts/image_gen.py": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873",
+    "skills/imagegen/scripts/remove_chroma_key.py": "fa2989807052b857bed08f7fee0caa2502b54c46afc0a6f28cd706c25f636630",
+    "skills/imagegen/SKILL.md": "706d4d96e1d5c9e6023fe3ccabba1bb34b364024d344fd25b8515ec7d28fe3c4",
+    "skills/ui-design-kit/agents/openai.yaml": "269d9c7856f6e2a3337a976f469e3e0a150868b2d6684494b74d438d12d8c3d5",
+    "skills/ui-design-kit/SKILL.md": "8079de436315c179987fd131671ea16a6ea943dfd1f70b4a88fbed2888987903",
+    "skills/ui-ideation/agents/openai.yaml": "e1aad3e5c2653cacf63039538441d1519881bac1bc96837ddace9d01b0ec0683",
+    "skills/ui-ideation/SKILL.md": "8754236620f430ed6e9ee82e9ac7f93f5ecb7b00f0f76bfab0c5d7a6f43b6263",
+    "THIRD_PARTY_NOTICES.md": "4072da02f500e3f70604a09aea622edbe6166027a32f634710d124b6fecef9ba"
+  }
+}

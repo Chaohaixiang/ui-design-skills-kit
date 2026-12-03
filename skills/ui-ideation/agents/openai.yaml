@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Ideation · 视觉方案入口"
+  short_description: "UI workflow and visual exploration"
+  default_prompt: "Use $ui-ideation to route visual concept exploration to the installed Product Design plugin."

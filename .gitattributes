@@ -1,0 +1,2 @@
+# Preserve file bytes so bundle.json hashes match ZIP and Git checkouts.
+* -text
